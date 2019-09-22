@@ -7,7 +7,6 @@ import (
 	"fmt"
 
 	rb "github.com/doshiraki/rbtree_bygo"
-	//rb "local.org/_works/skelton/rbtree"
 )
 
 func main() {
