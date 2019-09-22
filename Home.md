@@ -1,6 +1,6 @@
 Welcome to the rbtree_bygo wiki!
 
-`
+```go
 package main
 
 import (
@@ -57,4 +57,4 @@ func main() {
 }
 
 
-`
+```
