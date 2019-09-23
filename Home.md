@@ -1,5 +1,6 @@
 Welcome to the rbtree_bygo wiki!
 
+RBTree Sample Code
 ```go
 package main
 
